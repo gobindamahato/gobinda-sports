@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gobinda Sports</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+    }
+    nav a:hover {
+      background: #1abc9c;
+    }
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: url('https://images.unsplash.com/photo-1603297632097-86a9d8e1f73a?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+      color: white;
+    }
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 20px;
+    }
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Gobinda Sports</h1>
+    <p>Football & Cricket Business Website</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to Gobinda Sports</h1>
+    <p>Your trusted partner in Football & Cricket gear</p>
+  </div>
+
+  <div class="section" id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=500&q=80" alt="Football">
+        <h3>Football Kits</h3>
+        <p>High-quality footballs, shoes, and jerseys.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1594938298603-c8148d0f5b9d?auto=format&fit=crop&w=500&q=80" alt="Cricket">
+        <h3>Cricket Gear</h3>
+        <p>Bats, pads, helmets, and gloves.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600172454294-df2c46f14b40?auto=format&fit=crop&w=500&q=80" alt="Accessories">
+        <h3>Accessories</h3>
+        <p>Sports bags, bottles, and training equipment.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="about">
+    <h2>About Us</h2>
+    <p>At Gobinda Sports, we aim to provide the best football and cricket gear at affordable prices. Our mission is to support young athletes and promote sports culture.</p>
+  </div>
+
+  <div class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@gobindasports.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </div>
+
+  <footer>
+    <p>© 2025 Gobinda Sports. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
